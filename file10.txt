@@ -1,1 +1,4 @@
 päivän 29.4.2026 testailut git/GitHub.
+
+Tämä githubiin laitetaan.
+Miksi ei päivitä githubiin?
